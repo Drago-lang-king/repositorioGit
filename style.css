@@ -58,3 +58,50 @@ body{
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
 }
+
+button{
+    height: 65px;
+    border: none;
+    border-radius: 15px;
+    background-color: #333;
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+button:hover{
+    background-color: #444;
+    
+}
+
+button:active{
+    transform: scale(0.94);
+
+}
+.operador{
+    background-color: #ff9500;
+
+}
+.operador:hover{
+    background-color: #ffad32;
+
+}
+.especial{
+    background-color: #555;
+
+}
+.especial:hover{
+    background-color: #666;
+
+}
+.igual{
+    background-color: #2196f3;
+}
+.igual:hover{
+    background-color: #42a5f5;
+}
+.cero{
+    grid-column: span 2;
+}

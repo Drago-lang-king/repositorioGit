@@ -154,3 +154,42 @@ function mostrarOperador(op) {
       return op;
   }
 }
+document.addEventListener("keydown", function (event) {
+  const tecla = event.key;
+  if (!isNaN(tecla)) {
+    agregarNumero(tecla);
+  }
+
+  if (tecla === ".") {
+    agregarDecimal();
+  }
+
+  if (tecla === "+") {
+    seleccionarOperador("+");
+  }
+
+  if (tecla === "-") {
+    seleccionarOperador("-");
+  }
+
+  if (tecla === "*") {
+    seleccionarOperador("*");
+  }
+
+  if (tecla === "/") {
+    event.preventDefault();
+    seleccionarOperador("/");
+  }
+
+  if (tecla === "Enter") {
+    calcular();
+  }
+
+  if (tecla === "Backspace") {
+    borrar();
+  }
+
+  if (tecla === "Escape") {
+    limpiar();
+  }
+});

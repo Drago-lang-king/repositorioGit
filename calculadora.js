@@ -108,3 +108,49 @@ function limpiar() {
   resultado.textContent = "0";
   operacion.textContent = "";
 }
+function borrar() {
+  numeroActual = numeroActual.slice(0, -1);
+
+  mostrar();
+}
+
+function porcentaje() {
+  if (numeroActual === "") {
+    return;
+  }
+
+  numeroActual = (parseFloat(numeroActual) / 100).toString();
+
+  mostrar();
+}
+
+function mostrar() {
+  resultado.textContent = numeroActual === "" ? "0" : numeroActual;
+
+  actualizarOperacion();
+}
+
+function actualizarOperacion() {
+  if (numeroAnterior !== "" && operador !== "") {
+    operacion.textContent = `${numeroAnterior} ${mostrarOperador(operador)}`;
+  }
+}
+
+function mostrarOperador(op) {
+  switch (op) {
+    case "*":
+      return "×";
+
+    case "/":
+      return "÷";
+
+    case "-":
+      return "−";
+
+    case "+":
+      return "+";
+
+    default:
+      return op;
+  }
+}

@@ -13,29 +13,30 @@
             <div id="resultado">0</div>
         </div>
         <div class="botones">
-            <button class="especial">AC</button>
-            <button class="especial">⌫</button>
-            <button class="especial">%</button>
-            <button class="operador">÷</button>
+            <button class="especial" onclick="limpiar()">AC</button>
+            <button class="especial" onclick="borrar()">⌫</button>
+            <button class="especial" onclick="porcentaje()">%</button>
+            <button class="operador" onclick="seleccionarOperador('/')">÷</button>
 
-            <button>7</button>
-            <button>8</button>
-            <button>9</button>
-            <button class="operador">x</button>
+            <button onclick="agregarNumero('7')">7</button>
+            <button onclick="agregarNumero('8')">8</button>
+            <button onclick="agregarNumero('9')">9</button>
+            <button class="operador" onclick="seleccionarOperador('*')">x</button>
 
-            <button>4</button>
-            <button>5</button>
-            <button>6</button>
-            <button class="operador">-</button>
+            <button onclick="agregarNumero('4')">4</button>
+            <button onclick="agregarNumero('5')">5</button>
+            <button onclick="agregarNumero('6')">6</button>
+            <button class="operador" onclick="seleccionarOperador('-')">−</button>
 
-            <button>1</button>
-            <button>2</button>
-            <button>3</button>
-            <button class="operador">+</button>
 
-            <button class="cero">0</button>
-            <button>.</button>
-            <button class="igual">=</button>
+            <button onclick="agregarNumero('1')">1</button>
+            <button onclick="agregarNumero('2')">2</button>
+            <button onclick="agregarNumero('3')">3</button>
+            <button class="operador" onclick="seleccionarOperador('+')">+</button>
+
+            <button class="cero" onclick="agregarNumero('0')">0</button>
+            <button onclick="agregarDecimal()">.</button>
+            <button class="igual" onclick="calcular()">=</button>
         </div>
     </div>
     <script src="calculadora.js"></script>
